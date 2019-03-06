@@ -3,7 +3,8 @@
  It's app for animating texts.
 
 ### What you need to run the app: 
-* Swift 3.0 or later
-* Xcode 8.2 or later
+* Xcode 9.1 or later
 
-but use a Swift 3.0 library in a Swift 2.x project, and So on.
+this app built on Swift 3.0, and If you want to run it use Xcode 9.1 or later.
+
+ Don't convert the code to Swift 4.0.
